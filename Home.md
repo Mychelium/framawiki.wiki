@@ -6,4 +6,3 @@ This [{{gradual}}Wiki] is viewable here : <https://github.com/Gradual-Quanta/{{g
 
 ### let's test this :
 this is an [[holoLink]] which might be resolved with GitHub wiki too... 
-
