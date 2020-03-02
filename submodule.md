@@ -20,3 +20,8 @@ git checkout re-attached
 git checkout master
 git reset --hard
 git branch -d re-attached 
+
+# fatal: refusing to merge unrelated histories
+git pull --allow-unrelated-histories origin master
+git fetch
+git reset --hard origin/master
