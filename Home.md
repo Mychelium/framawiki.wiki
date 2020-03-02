@@ -1,8 +1,8 @@
-##Welcome to the framawiki wiki!
+##Welcome to the {{gradual}}wiki wiki!
 
-It is where I backup the wiki pages generated with [framapad](https://framapad.org/)
+It is where I backup the wiki pages generated with [{{gradual}}pad](https://{{gradual}}pad.org/)
 
-This [framaWiki] is viewable here : <https://github.com/Gradual-Quanta/framawiki/wiki>
+This [{{gradual}}Wiki] is viewable here : <https://github.com/Gradual-Quanta/{{gradual}}wiki/wiki>
 
 ### let's test this :
 this is an [[holoLink]] which might be resolved with GitHub wiki too... 
