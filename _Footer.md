@@ -1,1 +1,1 @@
-this page is part of #framaWiki
+this page is part of #{{gradual}}Wiki
