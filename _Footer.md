@@ -1,2 +1,2 @@
-this page is part of #{{gradual}}Wiki
-<script src=test.js></script>
+this <i>page</i> is part of #{{gradual}}Wiki
+
