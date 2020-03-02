@@ -8,7 +8,10 @@
  **bold**
  __italic__
 
- ![image](https://example.com/img/photo.jpg)
+ ![image](https://picsum.photos/300/200)
+<style>img[alt=image] { width: 300px; }</style>
+
+ [PaD](https://pbase.com/galleries?view=pad)
 
  + [v] item 1
  + [x] item 2
