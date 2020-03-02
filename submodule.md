@@ -7,4 +7,11 @@ git submodule update --init --recursive
 # or
 git submodule foreach --recursive git submodule update --init
 
+# pushing a detached HEAD
 git push origin HEAD:master
+# attaching a HEAD
+git branch re-attached <commitid>
+git checkout master
+git merge re-attached
+git rebase re-attached
+git branch -d re-attached
