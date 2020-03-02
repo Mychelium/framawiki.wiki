@@ -15,3 +15,8 @@ git checkout master
 git merge re-attached
 git rebase re-attached
 git branch -d re-attached
+git checkout re-attached
+
+git checkout master
+git reset --hard
+git branch -d re-attached 
