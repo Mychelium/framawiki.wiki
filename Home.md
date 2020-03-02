@@ -1,6 +1,9 @@
-##Welcome to the {{gradual}}wiki wiki!
+---
+gradual: git
+---
+## Welcome to the {{gradual}}wiki wiki!
 
-It is where I backup the wiki pages generated with [{{gradual}}pad](https://{{gradual}}pad.org/)
+It is where I backup the wiki pages generated with [{{page.gradual}}pad](https://{{gradual}}pad.org/)
 
 This [{{gradual}}Wiki] is viewable here : <https://github.com/Gradual-Quanta/{{gradual}}wiki/wiki>
 
