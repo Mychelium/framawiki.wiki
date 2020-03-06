@@ -1,3 +1,6 @@
+---
+layout: default
+---
 # Interdimensional Free Concils
 
 [Interdimensional Free Councils][1] (referenced markdown link)
