@@ -24,7 +24,7 @@ We support search using '{{mustache}}' keyword :
 - '{{START}}=searching+with+startpage'
 - '{{DUCK}}=!g+searching+with+duckduckgo': [duck]({{DUCK}}=!g+searching+with+duckduckgo)
 
-The {{gradual}}pad can be localized at : [{{pageName}}](https://mensuel.framapad.org/p/{{pageName}})
+The {{gradual}}pad can be localized at : [{{pageName}}](https://bimestriel.framapad.org/p/{{pageName}})
 
 Feel free to collaboratively edit it !
 
@@ -33,7 +33,7 @@ Feel free to collaboratively edit it !
 ___
 Don't modify anything below !
 
-### to [edit] this page : <https://mensuel.framapad.org/p/{{pageName}}>
+### to [edit] this page : <https://bimestriel.framapad.org/p/{{pageName}}>
 
 notes:
     
