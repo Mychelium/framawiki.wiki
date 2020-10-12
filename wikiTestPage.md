@@ -42,7 +42,7 @@ an example can be :
 ___
 Don't modify anything below !
 
-### to [edit] this page : <https://mensuel.framapad.org/p/{{framaid}}>
+### to [edit] this page : <https://bimestriel.framapad.org/p/{{framaid}}>
 
 note: this page is writen in [[markdown format]] (plain/text with some easy marker for links and decoration
 
